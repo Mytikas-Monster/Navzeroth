@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "registry_sha256": "cca9c39fe42fbfee29dac150f5d9ab8a44ea0c88e24a465c659cf801475d91f1",
+  "registry_sha256": "5685c5465f55e8e18b6e03eaf1776b5f87d840d828da970d5021267a2db30380",
   "method": "github_commit_metadata",
   "reviewer": "Codex /root",
   "reviewed_on": "2026-10-15",
