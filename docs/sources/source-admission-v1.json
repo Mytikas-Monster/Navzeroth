@@ -558,7 +558,7 @@
     },
     {
       "id": "wago-tools-wowf",
-      "revision": "e85949fbd58af4ba3dba96ec99f36360d834266b",
+      "revision": "9b0c1238ecbefffabcd7d1b8299bf52660218a1f",
       "publisher": "wago.tools",
       "origin": {
         "edition": "wow_forever",
@@ -594,9 +594,9 @@
       },
       "files": [
         {
-          "path": "content/source-materials/objects/9aac5960ef4b8f3c01d9f46f399628ce7bb633ff865709d59fb59d9ce4cb43df",
-          "bytes": 152398,
-          "sha256": "9aac5960ef4b8f3c01d9f46f399628ce7bb633ff865709d59fb59d9ce4cb43df",
+          "path": "content/source-materials/objects/a27b4d7e8fecd42b8841ab57738fc503417fb8fceeb8015be78755540de060bf",
+          "bytes": 154278,
+          "sha256": "a27b4d7e8fecd42b8841ab57738fc503417fb8fceeb8015be78755540de060bf",
           "url": "https://wago.tools/db2/AreaTable/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -636,9 +636,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/0f3a75bdd765a2138181e771f68a93be8a0f5124468164c40615b1e664582744",
-          "bytes": 1443879,
-          "sha256": "0f3a75bdd765a2138181e771f68a93be8a0f5124468164c40615b1e664582744",
+          "path": "content/source-materials/objects/772779f4d929fdab41f71fb5912ecd13fb8ceff2db3f27991d8698a5d37841f1",
+          "bytes": 1446985,
+          "sha256": "772779f4d929fdab41f71fb5912ecd13fb8ceff2db3f27991d8698a5d37841f1",
           "url": "https://wago.tools/db2/Item/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -650,9 +650,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/04ef3ef49aed8f98b0ffe357f980b08afd6e32b62ef592afe03e620ab95e6648",
-          "bytes": 5367694,
-          "sha256": "04ef3ef49aed8f98b0ffe357f980b08afd6e32b62ef592afe03e620ab95e6648",
+          "path": "content/source-materials/objects/1eea53e273798fed61eec3d60de80579a1469591afad049341d29fe3caadaa1d",
+          "bytes": 5387694,
+          "sha256": "1eea53e273798fed61eec3d60de80579a1469591afad049341d29fe3caadaa1d",
           "url": "https://wago.tools/db2/ItemSparse/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -664,9 +664,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/a4fa6474f5bba3dc815f0e78943b3a907840b8f44bba605d4ff0680048994908",
-          "bytes": 12296,
-          "sha256": "a4fa6474f5bba3dc815f0e78943b3a907840b8f44bba605d4ff0680048994908",
+          "path": "content/source-materials/objects/14e0242a04796b5639a7f0a580974cb88ab700ac0d389b0c9184a9d7bbd8223c",
+          "bytes": 12632,
+          "sha256": "14e0242a04796b5639a7f0a580974cb88ab700ac0d389b0c9184a9d7bbd8223c",
           "url": "https://wago.tools/db2/Map/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -692,9 +692,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/ecdc96fca011a72281802b0a10e6e36dbcc9c072c2dfae93b5ceaa9f31aa74e7",
-          "bytes": 407585,
-          "sha256": "ecdc96fca011a72281802b0a10e6e36dbcc9c072c2dfae93b5ceaa9f31aa74e7",
+          "path": "content/source-materials/objects/01be997e6dbf1c4d897477a734d58c186d85a917ea1976cdfcd2cb07e715205e",
+          "bytes": 407573,
+          "sha256": "01be997e6dbf1c4d897477a734d58c186d85a917ea1976cdfcd2cb07e715205e",
           "url": "https://wago.tools/db2/SkillLineAbility/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -706,9 +706,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/cc8e495092e5030ccfc2719dd052948cb7e6debca79584260abd560582b855fc",
-          "bytes": 2246336,
-          "sha256": "cc8e495092e5030ccfc2719dd052948cb7e6debca79584260abd560582b855fc",
+          "path": "content/source-materials/objects/d15223d820256dd1f47ade4ff2c2833d03f066ac6da8769c31b8110366aab637",
+          "bytes": 2290546,
+          "sha256": "d15223d820256dd1f47ade4ff2c2833d03f066ac6da8769c31b8110366aab637",
           "url": "https://wago.tools/db2/Spell/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -720,9 +720,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/f7a4ee0244a9363e15a2aec0cc69525d7b1e75e11518df920608b285eedd4fc8",
-          "bytes": 316187,
-          "sha256": "f7a4ee0244a9363e15a2aec0cc69525d7b1e75e11518df920608b285eedd4fc8",
+          "path": "content/source-materials/objects/f585622be3821757d6e71a96a0a3aefadbbba80925ab22097226ac70d76e8f2c",
+          "bytes": 318961,
+          "sha256": "f585622be3821757d6e71a96a0a3aefadbbba80925ab22097226ac70d76e8f2c",
           "url": "https://wago.tools/db2/SpellLevels/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -734,9 +734,9 @@
           "transformation": "world_to_content_v4"
         },
         {
-          "path": "content/source-materials/objects/02128e7f52b8741d2bd144f273cad5e29da384636096087f567db8734a939934",
-          "bytes": 851618,
-          "sha256": "02128e7f52b8741d2bd144f273cad5e29da384636096087f567db8734a939934",
+          "path": "content/source-materials/objects/6314e5a493de0539d4179a87b15b9a5cfe4c62f158f4cd62738ab6d7a562666b",
+          "bytes": 868407,
+          "sha256": "6314e5a493de0539d4179a87b15b9a5cfe4c62f158f4cd62738ab6d7a562666b",
           "url": "https://wago.tools/db2/SpellName/csv?product=wowf&build=1.60.1.70245",
           "fields": [
             "items.items",
@@ -2709,7 +2709,7 @@
     },
     {
       "id": "gen-world-db2-wow-forever-1.60.1.70245",
-      "revision": "42e0852438b88269381fd0f8861a301cfb12b1934175386d715472f6fc7c57f4",
+      "revision": "7b6df81f3744506a350e1a5063b2e5ab23420f665350f762bc2601d708e7fb5c",
       "publisher": "Navzeroth data generators (gen_world_db2); https://github.com/Laymer/Navzeroth",
       "origin": {
         "edition": "wow_forever",
@@ -2733,7 +2733,7 @@
       },
       "retrieval": {
         "method": "manual_local",
-        "max_total_bytes": 59607104,
+        "max_total_bytes": 59783102,
         "minimum_interval_ms": 1000,
         "max_requests": 10,
         "access_evidence": {
@@ -2746,9 +2746,9 @@
       "files": [
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0000.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/560cdd41742eac0d32994b89b7b30db1d3918db98639919077ac915fb359df76",
-          "sha256": "560cdd41742eac0d32994b89b7b30db1d3918db98639919077ac915fb359df76",
-          "bytes": 8322921,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/de3d947bf3a77be9f6ec3e6b7061ed3d9d1d054b7b4080a44e27be183da5f5af",
+          "sha256": "de3d947bf3a77be9f6ec3e6b7061ed3d9d1d054b7b4080a44e27be183da5f5af",
+          "bytes": 8322964,
           "fields": [
             "class_roles.base_level",
             "class_roles.class_mask",
@@ -2784,9 +2784,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0001.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/43b980dc95a9a8bc64d8387b9344c7289640bed9e4680fb4f7fc992ce64a1544",
-          "sha256": "43b980dc95a9a8bc64d8387b9344c7289640bed9e4680fb4f7fc992ce64a1544",
-          "bytes": 8322986,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/8d3f1c9fbcc42441f0ffe624326afb099535299de7d8784759623a505f2a8197",
+          "sha256": "8d3f1c9fbcc42441f0ffe624326afb099535299de7d8784759623a505f2a8197",
+          "bytes": 8322990,
           "fields": [
             "equipment.allowable_class",
             "equipment.allowable_race",
@@ -2807,9 +2807,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0002.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/05a94a40fc95ef43dc37bd495f20864249f68fe795c9d99247e1b92ba15b4d22",
-          "sha256": "05a94a40fc95ef43dc37bd495f20864249f68fe795c9d99247e1b92ba15b4d22",
-          "bytes": 8323020,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/19175afe142864f818d6407041eb4692e7e85df7e2863f2ca7183690771f1a76",
+          "sha256": "19175afe142864f818d6407041eb4692e7e85df7e2863f2ca7183690771f1a76",
+          "bytes": 8323003,
           "fields": [
             "equipment.allowable_class",
             "equipment.allowable_race",
@@ -2830,9 +2830,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0003.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/53700c1d40bc3aadcf73d75d78556726022d0523639829c1971cbfc3f948d8a7",
-          "sha256": "53700c1d40bc3aadcf73d75d78556726022d0523639829c1971cbfc3f948d8a7",
-          "bytes": 8322904,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/bc6e4771e02483b829d352f4f54952f4c57e43850e09a8fc5d94f11ae6cb76fd",
+          "sha256": "bc6e4771e02483b829d352f4f54952f4c57e43850e09a8fc5d94f11ae6cb76fd",
+          "bytes": 8323085,
           "fields": [
             "equipment.allowable_class",
             "equipment.allowable_race",
@@ -2853,9 +2853,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0004.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/41bf7494c21b1f5bef28820081b25223ecac4e2e73ec37d25f56c5ad0dcac1c5",
-          "sha256": "41bf7494c21b1f5bef28820081b25223ecac4e2e73ec37d25f56c5ad0dcac1c5",
-          "bytes": 8323011,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/3ed9b7ff232d1a6aed4d970ecd5b3d1f9bc1f5bb0aa2930f44d541e0177a1832",
+          "sha256": "3ed9b7ff232d1a6aed4d970ecd5b3d1f9bc1f5bb0aa2930f44d541e0177a1832",
+          "bytes": 8323097,
           "fields": [
             "equipment.allowable_class",
             "equipment.allowable_race",
@@ -2876,9 +2876,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0005.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/1b87ae2aab95be3f20f545420c8a5b3ae1fc306bef3b824018448461c6ba966d",
-          "sha256": "1b87ae2aab95be3f20f545420c8a5b3ae1fc306bef3b824018448461c6ba966d",
-          "bytes": 8323089,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/6184237716285f97cbcfcb7200597b65b38d690f5fde5fce51f8855e41d14dd1",
+          "sha256": "6184237716285f97cbcfcb7200597b65b38d690f5fde5fce51f8855e41d14dd1",
+          "bytes": 8323045,
           "fields": [
             "equipment.allowable_class",
             "equipment.allowable_race",
@@ -2899,9 +2899,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0006.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/51248de0cd428a65f18fd8f5948ef34938eb2a1d9db344be8192963c594f3f88",
-          "sha256": "51248de0cd428a65f18fd8f5948ef34938eb2a1d9db344be8192963c594f3f88",
-          "bytes": 8323080,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/da98a4300071a654ccb12d7acd62d3c492553da9c0fac4e92d4c13af56a4b71e",
+          "sha256": "da98a4300071a654ccb12d7acd62d3c492553da9c0fac4e92d4c13af56a4b71e",
+          "bytes": 8323068,
           "fields": [
             "equipment.allowable_class",
             "equipment.allowable_race",
@@ -2927,9 +2927,9 @@
         },
         {
           "path": "gen_world_db2/wow_forever/1.60.1.70245/part-0007.json",
-          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/183bc0dc98ba857e451291885c3af45ffd94ee6e1038b00fcdfbf13f45e564a5",
-          "sha256": "183bc0dc98ba857e451291885c3af45ffd94ee6e1038b00fcdfbf13f45e564a5",
-          "bytes": 1327870,
+          "url": "https://github.com/Laymer/Navzeroth/blob/main/content/source-materials/objects/2e54d2e59051b12617269d89cd895dfbdb19cb0c70e1cc27695d19f1f51ab41a",
+          "sha256": "2e54d2e59051b12617269d89cd895dfbdb19cb0c70e1cc27695d19f1f51ab41a",
+          "bytes": 1503627,
           "fields": [
             "geography.area_id",
             "geography.exploration_level",
