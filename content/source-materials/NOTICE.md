@@ -188,19 +188,19 @@ Attribution: CMaNGOS Classic-DB contributors; https://github.com/cmangos/classic
 
 ### gen-world-db2-wow-forever-1.60.1.70245
 
-Publisher: Navzeroth data generators (gen_world_db2); https://github.com/Laymer/Navzeroth. Origin: `wow_forever`, build `1.60.1.70245`. Revision `ffd33775653b84553d6c2f8eafe0b1f2c3ff81545f283be3b12ade6302776d09`.
+Publisher: Navzeroth data generators (gen_world_db2); https://github.com/Laymer/Navzeroth. Origin: `wow_forever`, build `1.60.1.70245`. Revision `696b14d68c8b8e94704cdaec57c86509d1592e5a7a0a15ae38b02234f72c2de5`.
 
 Licence: LicenseRef-Blizzard-client-data-via-wago-tools.
 Attribution: World of Warcraft Forever 1.60.1 client data (Blizzard Entertainment) via wago.tools DB2 exports; https://wago.tools.
 
-8 documents, 59775497 bytes:
+8 documents, 59775499 bytes:
 
-- `gen_world_db2/wow_forever/1.60.1.70245/part-0000.json` → [`7810b3917dfc32b670d7a4ae8a277852eda8dbe7ddb301248433a3b879e2fe46`](objects/7810b3917dfc32b670d7a4ae8a277852eda8dbe7ddb301248433a3b879e2fe46) (8323022 bytes)
+- `gen_world_db2/wow_forever/1.60.1.70245/part-0000.json` → [`637e242b075a4bfc6df318a96921d6dbc776cabc4f067ff854999b8b8285a449`](objects/637e242b075a4bfc6df318a96921d6dbc776cabc4f067ff854999b8b8285a449) (8323024 bytes)
 - `gen_world_db2/wow_forever/1.60.1.70245/part-0001.json` → [`4eb7cb23422f955506c2dac395997e40ad747d0a484f7cc265fd0a8539509b31`](objects/4eb7cb23422f955506c2dac395997e40ad747d0a484f7cc265fd0a8539509b31) (8322991 bytes)
 - `gen_world_db2/wow_forever/1.60.1.70245/part-0002.json` → [`5278ef575dd1c31c6c7cff2f1f299cc5bd685220fe44885d4ac2e4a706271642`](objects/5278ef575dd1c31c6c7cff2f1f299cc5bd685220fe44885d4ac2e4a706271642) (8322969 bytes)
 - `gen_world_db2/wow_forever/1.60.1.70245/part-0003.json` → [`99d62a8d105ae339273aca74494ba5c159fe04dfc84dc4276347035d78ddea63`](objects/99d62a8d105ae339273aca74494ba5c159fe04dfc84dc4276347035d78ddea63) (8322998 bytes)
 - `gen_world_db2/wow_forever/1.60.1.70245/part-0004.json` → [`3e27addc00cc562025206b6d6b40e29115642fd46f12220ce5be520010c45ad1`](objects/3e27addc00cc562025206b6d6b40e29115642fd46f12220ce5be520010c45ad1) (8323004 bytes)
-- `gen_world_db2/wow_forever/1.60.1.70245/part-0005.json` → [`4dea828aecbf19fd5d5588b70f409332a1d0eba913be24c7cd0e213c5ac53b2a`](objects/4dea828aecbf19fd5d5588b70f409332a1d0eba913be24c7cd0e213c5ac53b2a) (8323010 bytes)
+- `gen_world_db2/wow_forever/1.60.1.70245/part-0005.json` → [`c22d20bd935ef0ea531108c2b470b6f6f7cfba4c9d93ad7e37ce974220a62579`](objects/c22d20bd935ef0ea531108c2b470b6f6f7cfba4c9d93ad7e37ce974220a62579) (8323010 bytes)
 - `gen_world_db2/wow_forever/1.60.1.70245/part-0006.json` → [`1cbaa32d3cc85c2ee7e34e364a0087c6b3998df9e838b362671ff3870a87621c`](objects/1cbaa32d3cc85c2ee7e34e364a0087c6b3998df9e838b362671ff3870a87621c) (8322993 bytes)
 - `gen_world_db2/wow_forever/1.60.1.70245/part-0007.json` → [`044abda782d3ff666ba3a88d7d6539562f2aae10f6617d0474ab07634d558d61`](objects/044abda782d3ff666ba3a88d7d6539562f2aae10f6617d0474ab07634d558d61) (1514510 bytes)
 
